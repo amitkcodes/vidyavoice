@@ -1,0 +1,18 @@
+# Render.com par VidyaVoice ka chhota ONLINE DEMO (free plan).
+# Asli product Raspberry Pi par offline chalta hai — ye sirf portfolio demo hai.
+services:
+  - type: web
+    name: vidyavoice-demo
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python build_question_bank.py --per-chapter 300
+    startCommand: VV_PORT=$PORT python app.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: VV_PER_CHAPTER
+        value: "300"
+      - key: VV_TEACHER_PIN
+        value: "1234"
+      - key: VV_SECRET
+        generateValue: true

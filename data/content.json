@@ -1,0 +1,194 @@
+{
+  "subjects": {
+    "ganit": {
+      "name": "गणित (Maths)",
+      "icon": "➕",
+      "color": "#1D9E75",
+      "lessons": [
+        {
+          "id": "g1",
+          "title": "जोड़ना (Addition)",
+          "level": 1,
+          "content": "जब हम दो या अधिक संख्याओं को मिलाते हैं, उसे जोड़ना कहते हैं।\n\nउदाहरण: 3 + 2 = 5\n\nसोचो: तुम्हारे पास 3 सेब हैं, तुम्हारे दोस्त ने 2 सेब दिए। अब कुल कितने सेब?",
+          "example_visual": "🍎🍎🍎 + 🍎🍎 = 🍎🍎🍎🍎🍎",
+          "question_pool": [
+            {"q": "4 + 3 = ?", "options": ["5","7","8","6"], "answer": 1, "hint": "4 उंगलियाँ और 3 उंगलियाँ गिनो", "spoken_q": "4 aur 3 ko jodon"},
+            {"q": "6 + 5 = ?", "options": ["10","12","11","9"], "answer": 2, "hint": "6 के बाद 5 और गिनो", "spoken_q": "6 aur 5 ko jodon"},
+            {"q": "10 + 8 = ?", "options": ["17","18","19","16"], "answer": 1, "hint": "10 + 8, दहाई याद रखो", "spoken_q": "10 aur 8 ka jod"},
+            {"q": "15 + 7 = ?", "options": ["21","22","20","23"], "answer": 1, "hint": "15 के बाद 7 और", "spoken_q": "15 aur 7 ka jod"},
+            {"q": "25 + 14 = ?", "options": ["38","39","40","37"], "answer": 1, "hint": "इकाई और दहाई अलग जोड़ो", "spoken_q": "25 aur 14 ka jod"},
+            {"q": "8 + 9 = ?", "options": ["16","17","18","15"], "answer": 1, "hint": "8 के बाद 9 गिनो", "spoken_q": "8 aur 9 ka jod"},
+            {"q": "12 + 13 = ?", "options": ["24","25","26","23"], "answer": 1, "hint": "दहाई: 1+1=2, इकाई: 2+3=5", "spoken_q": "12 aur 13 ka jod"},
+            {"q": "30 + 45 = ?", "options": ["74","75","76","73"], "answer": 1, "hint": "दहाई: 3+4=7, इकाई: 0+5=5", "spoken_q": "30 aur 45 ka jod"},
+            {"q": "7 + 7 = ?", "options": ["12","13","14","15"], "answer": 2, "hint": "सात का दोगुना", "spoken_q": "7 aur 7 ka jod"},
+            {"q": "50 + 50 = ?", "options": ["90","95","100","105"], "answer": 2, "hint": "पचास का दोगुना", "spoken_q": "50 aur 50 ka jod"},
+            {"q": "3 + 9 = ?", "options": ["11","12","13","10"], "answer": 1, "hint": "9 के baad 3 aur gino", "spoken_q": "3 aur 9 ka jod"},
+            {"q": "20 + 35 = ?", "options": ["54","55","56","53"], "answer": 1, "hint": "Dahee aur ikaaee alag jodo", "spoken_q": "20 aur 35 ka jod"}
+          ]
+        },
+        {
+          "id": "g2",
+          "title": "घटाना (Subtraction)",
+          "level": 2,
+          "content": "जब हम एक संख्या में से दूसरी संख्या को हटाते हैं, उसे घटाना कहते हैं।\n\nउदाहरण: 7 - 3 = 4\n\nसोचो: तुम्हारे पास 7 रोटियाँ थीं, 3 खा लीं। अब कितनी बचीं?",
+          "example_visual": "🫓🫓🫓🫓🫓🫓🫓 - 🫓🫓🫓 = 🫓🫓🫓🫓",
+          "question_pool": [
+            {"q": "9 - 4 = ?", "options": ["4","5","6","3"], "answer": 1, "hint": "9 में से 4 हटाओ", "spoken_q": "9 mein se 4 ghatao"},
+            {"q": "15 - 8 = ?", "options": ["6","8","7","9"], "answer": 2, "hint": "15 में से 8 हटाओ", "spoken_q": "15 mein se 8 ghatao"},
+            {"q": "20 - 12 = ?", "options": ["7","9","8","10"], "answer": 2, "hint": "बीस में से बारह", "spoken_q": "20 mein se 12 ghatao"},
+            {"q": "50 - 23 = ?", "options": ["26","28","27","29"], "answer": 2, "hint": "इकाई और दहाई अलग घटाओ", "spoken_q": "50 mein se 23 ghatao"},
+            {"q": "100 - 45 = ?", "options": ["54","56","55","57"], "answer": 2, "hint": "सौ में से पैंतालीस", "spoken_q": "100 mein se 45 ghatao"},
+            {"q": "18 - 9 = ?", "options": ["8","9","10","7"], "answer": 1, "hint": "अठारह में से नौ", "spoken_q": "18 mein se 9 ghatao"},
+            {"q": "30 - 15 = ?", "options": ["14","16","15","13"], "answer": 2, "hint": "तीस का आधा", "spoken_q": "30 mein se 15 ghatao"},
+            {"q": "45 - 20 = ?", "options": ["24","26","25","23"], "answer": 2, "hint": "पैंतालीस में से बीस", "spoken_q": "45 mein se 20 ghatao"},
+            {"q": "60 - 33 = ?", "options": ["26","28","27","25"], "answer": 2, "hint": "साठ में से तैंतीस", "spoken_q": "60 mein se 33 ghatao"},
+            {"q": "10 - 7 = ?", "options": ["2","3","4","5"], "answer": 1, "hint": "दस में से सात", "spoken_q": "10 mein se 7 ghatao"}
+          ]
+        },
+        {
+          "id": "g3",
+          "title": "पहाड़े (Tables)",
+          "level": 3,
+          "content": "गुणा के पहाड़े याद करना बहुत ज़रूरी है!\n\n2 का पहाड़ा:\n2×1=2, 2×2=4, 2×3=6, 2×4=8, 2×5=10\n\nतरकीब: हर बार 2 जोड़ते जाओ!",
+          "example_visual": "2 × 3 = 2+2+2 = 6",
+          "question_pool": [
+            {"q": "3 × 4 = ?", "options": ["10","12","11","13"], "answer": 1, "hint": "3 को 4 बार जोड़ो", "spoken_q": "3 guna 4"},
+            {"q": "5 × 6 = ?", "options": ["28","32","30","25"], "answer": 2, "hint": "5 का पहाड़ा", "spoken_q": "5 guna 6"},
+            {"q": "7 × 8 = ?", "options": ["54","56","58","52"], "answer": 1, "hint": "सात आठे...", "spoken_q": "7 guna 8"},
+            {"q": "9 × 9 = ?", "options": ["81","82","79","80"], "answer": 0, "hint": "नौ नौए...", "spoken_q": "9 guna 9"},
+            {"q": "6 × 7 = ?", "options": ["40","44","42","41"], "answer": 2, "hint": "छह सातें...", "spoken_q": "6 guna 7"},
+            {"q": "4 × 4 = ?", "options": ["14","16","18","12"], "answer": 1, "hint": "चार चौके...", "spoken_q": "4 guna 4"},
+            {"q": "8 × 3 = ?", "options": ["21","24","27","18"], "answer": 1, "hint": "आठ तीए...", "spoken_q": "8 guna 3"},
+            {"q": "2 × 9 = ?", "options": ["16","17","18","19"], "answer": 2, "hint": "दो नौए...", "spoken_q": "2 guna 9"},
+            {"q": "5 × 5 = ?", "options": ["20","25","30","15"], "answer": 1, "hint": "पाँच पाँचे...", "spoken_q": "5 guna 5"},
+            {"q": "10 × 7 = ?", "options": ["60","70","80","90"], "answer": 1, "hint": "दस सतें...", "spoken_q": "10 guna 7"},
+            {"q": "3 × 3 = ?", "options": ["6","8","9","12"], "answer": 2, "hint": "तीन तीए...", "spoken_q": "3 guna 3"},
+            {"q": "6 × 6 = ?", "options": ["34","36","38","32"], "answer": 1, "hint": "छह छक्के...", "spoken_q": "6 guna 6"}
+          ]
+        }
+      ]
+    },
+    "vigyan": {
+      "name": "विज्ञान (Science)",
+      "icon": "🔬",
+      "color": "#185FA5",
+      "lessons": [
+        {
+          "id": "v1",
+          "title": "पानी का चक्र (Water Cycle)",
+          "level": 1,
+          "content": "पानी का चक्र प्रकृति का जादू है!\n\n1. वाष्पीकरण: सूरज की गर्मी से पानी भाप बनता है\n2. संघनन: भाप ऊपर जाकर बादल बनती है\n3. वर्षा: बादल भारी होकर बारिश देते हैं\n4. फिर वही पानी नदी-तालाब में जाता है",
+          "example_visual": "☀️ → 💧→☁️ → 🌧️ → 🏞️ → ☀️",
+          "question_pool": [
+            {"q": "पानी भाप कब बनता है?", "options": ["ठंड में","सूरज की गर्मी से","रात में","बर्फ से"], "answer": 1, "hint": "गर्मी और पानी का संबंध सोचो", "spoken_q": "Paani bhaap kab banta hai"},
+            {"q": "बादल किससे बनते हैं?", "options": ["धुएं से","रेत से","पानी की भाप से","हवा से"], "answer": 2, "hint": "भाप ऊपर जाती है तो...", "spoken_q": "Baadal kisse bante hain"},
+            {"q": "वर्षा चक्र का पहला चरण कौन सा है?", "options": ["वर्षा","वाष्पीकरण","संघनन","बाढ़"], "answer": 1, "hint": "शुरुआत सूरज से होती है", "spoken_q": "Varsha chakra ka pehla charan"},
+            {"q": "बारिश के बाद पानी कहाँ जाता है?", "options": ["आसमान में","नदी और तालाब में","सूरज में","बादल में"], "answer": 1, "hint": "पानी नीचे बहता है", "spoken_q": "Baarish ke baad paani kahan jaata hai"},
+            {"q": "वाष्पीकरण में क्या होता है?", "options": ["पानी जमता है","पानी भाप बनता है","बादल बनते हैं","बारिश होती है"], "answer": 1, "hint": "वाष्प = भाप", "spoken_q": "Vaashpikaran mein kya hota hai"},
+            {"q": "संघनन में क्या होता है?", "options": ["पानी गर्म होता है","भाप बादल बनती है","बारिश होती है","नदी बनती है"], "answer": 1, "hint": "भाप ठंडी होकर...", "spoken_q": "Sanghanan mein kya hota hai"},
+            {"q": "पानी का चक्र कब रुकता है?", "options": ["रात में","सर्दी में","कभी नहीं रुकता","बारिश में"], "answer": 2, "hint": "प्रकृति का चक्र...", "spoken_q": "Paani ka chakra kab rukta hai"},
+            {"q": "भाप कहाँ जाती है?", "options": ["नीचे","ऊपर आसमान में","नदी में","जमीन में"], "answer": 1, "hint": "गर्म चीज़ें ऊपर जाती हैं", "spoken_q": "Bhaap kahan jaati hai"}
+          ]
+        },
+        {
+          "id": "v2",
+          "title": "पौधों का भोजन (Photosynthesis)",
+          "level": 2,
+          "content": "पौधे अपना खाना खुद बनाते हैं — इसे प्रकाश संश्लेषण कहते हैं!\n\nज़रूरी चीज़ें:\n• सूरज की रोशनी ☀️\n• पानी 💧\n• हवा से CO₂\n\nपौधा बनाता है: खाना (glucose) + ऑक्सीजन 🌿",
+          "example_visual": "☀️ + 💧 + CO₂ → 🌿 खाना + O₂",
+          "question_pool": [
+            {"q": "पौधे खाना बनाने के लिए क्या उपयोग करते हैं?", "options": ["मिट्टी और हवा","सूरज, पानी और CO₂","पानी और नमक","सिर्फ मिट्टी"], "answer": 1, "hint": "तीन चीज़ें चाहिए", "spoken_q": "Paudhe khaana kaise banaate hain"},
+            {"q": "प्रकाश संश्लेषण में कौन सी गैस निकलती है?", "options": ["CO₂","नाइट्रोजन","ऑक्सीजन","हाइड्रोजन"], "answer": 2, "hint": "हम सांस लेते हैं...", "spoken_q": "Prakash sanshleshan mein kaunsi gas nikalti hai"},
+            {"q": "पत्तियों का हरा रंग किससे आता है?", "options": ["पानी से","क्लोरोफिल से","मिट्टी से","धूप से"], "answer": 1, "hint": "क्लोरो = हरा", "spoken_q": "Pattiyon ka hara rang kisse aata hai"},
+            {"q": "रात में पौधे क्या करते हैं?", "options": ["ऑक्सीजन लेते हैं","CO₂ छोड़ते हैं","खाना बनाते हैं","सो जाते हैं"], "answer": 0, "hint": "रोशनी नहीं तो प्रकाश संश्लेषण नहीं", "spoken_q": "Raat mein paudhe kya karte hain"},
+            {"q": "पौधों को ऊर्जा कहाँ से मिलती है?", "options": ["मिट्टी से","पानी से","सूरज की रोशनी से","हवा से"], "answer": 2, "hint": "प्रकाश = रोशनी", "spoken_q": "Paudhon ko urja kahan se milti hai"},
+            {"q": "क्लोरोफिल का क्या काम है?", "options": ["पानी लेना","रोशनी सोखना","CO₂ छोड़ना","जड़ बनाना"], "answer": 1, "hint": "हरे रंग का काम", "spoken_q": "Chlorophyll ka kya kaam hai"},
+            {"q": "प्रकाश संश्लेषण कहाँ होता है?", "options": ["जड़ में","तने में","पत्तियों में","फूल में"], "answer": 2, "hint": "हरी पत्तियाँ...", "spoken_q": "Prakash sanshleshan kahan hota hai"}
+          ]
+        }
+      ]
+    },
+    "hindi": {
+      "name": "हिंदी (Hindi)",
+      "icon": "📖",
+      "color": "#993C1D",
+      "lessons": [
+        {
+          "id": "h1",
+          "title": "स्वर (Vowels)",
+          "level": 1,
+          "content": "हिंदी में 11 स्वर होते हैं:\n\nअ आ इ ई उ ऊ ए ऐ ओ औ अं\n\nस्वर वो अक्षर हैं जो बिना किसी और अक्षर की मदद के बोले जाते हैं।\n\nयाद करो: अनार, आम, इमली, ईख, उल्लू...",
+          "example_visual": "अ=अनार 🍎 | आ=आम 🥭 | इ=इमली | ई=ईख",
+          "question_pool": [
+            {"q": "'आम' शब्द में कौन सा स्वर है?", "options": ["अ","आ","इ","ई"], "answer": 1, "hint": "आ की मात्रा — ा", "spoken_q": "Aam mein kaun sa swar hai"},
+            {"q": "हिंदी में कितने स्वर होते हैं?", "options": ["9","13","11","10"], "answer": 2, "hint": "अ से अं तक गिनो", "spoken_q": "Hindi mein kitne swar hote hain"},
+            {"q": "'उल्लू' में कौन सा स्वर है?", "options": ["अ","इ","उ","ए"], "answer": 2, "hint": "उल्लू — शुरुआत देखो", "spoken_q": "Ullu mein kaun sa swar hai"},
+            {"q": "स्वरों को अंग्रेज़ी में क्या कहते हैं?", "options": ["Consonants","Vowels","Letters","Words"], "answer": 1, "hint": "A, E, I, O, U भी स्वर हैं", "spoken_q": "Swaron ko angrezi mein kya kehte hain"},
+            {"q": "'इमली' में कौन सा स्वर है?", "options": ["अ","इ","ई","उ"], "answer": 1, "hint": "इ की मात्रा — ि", "spoken_q": "Imli mein kaun sa swar hai"},
+            {"q": "'ऊन' में कौन सा स्वर है?", "options": ["उ","ऊ","ओ","औ"], "answer": 1, "hint": "लम्बा उ = ऊ", "spoken_q": "Un mein kaun sa swar hai"},
+            {"q": "व्यंजन किसे कहते हैं?", "options": ["स्वर को","जो स्वर नहीं हैं","सिर्फ क को","सिर्फ ख को"], "answer": 1, "hint": "स्वर नहीं = व्यंजन", "spoken_q": "Vyanjan kise kehte hain"},
+            {"q": "'ए' और 'ऐ' में क्या फ़र्क है?", "options": ["कोई फ़र्क नहीं","उच्चारण अलग है","दोनों एक हैं","दोनों व्यंजन हैं"], "answer": 1, "hint": "e vs ai — sound अलग", "spoken_q": "E aur ai mein kya farak hai"}
+          ]
+        },
+        {
+          "id": "h2",
+          "title": "व्यंजन (Consonants)",
+          "level": 2,
+          "content": "हिंदी में 33 व्यंजन होते हैं!\n\nक ख ग घ ङ\nच छ ज झ ञ\nट ठ ड ढ ण\nत थ द ध न\nप फ ब भ म\nय र ल व श ष स ह\n\nव्यंजन स्वर की मदद से बोले जाते हैं।",
+          "example_visual": "क + अ = क | क + आ = का | क + इ = कि",
+          "question_pool": [
+            {"q": "हिंदी में कितने व्यंजन होते हैं?", "options": ["26","33","11","52"], "answer": 1, "hint": "क से ह तक गिनो", "spoken_q": "Hindi mein kitne vyanjan hote hain"},
+            {"q": "'क' के बाद कौन सा व्यंजन आता है?", "options": ["ग","ख","घ","च"], "answer": 1, "hint": "क ख ग घ...", "spoken_q": "Ka ke baad kaun sa vyanjan aata hai"},
+            {"q": "'प' वर्ग में कितने अक्षर हैं?", "options": ["4","5","6","3"], "answer": 1, "hint": "प फ ब भ म", "spoken_q": "Pa varg mein kitne akshar hain"},
+            {"q": "व्यंजन किसकी मदद से बोले जाते हैं?", "options": ["व्यंजन की","स्वर की","मात्रा की","शब्द की"], "answer": 1, "hint": "क को 'क' बोलने के लिए...", "spoken_q": "Vyanjan kiski madad se bole jaate hain"},
+            {"q": "'ज' किस वर्ग का अक्षर है?", "options": ["क वर्ग","च वर्ग","ट वर्ग","त वर्ग"], "answer": 1, "hint": "च छ ज झ ञ", "spoken_q": "Ja kis varg ka akshar hai"},
+            {"q": "'ट' के बाद कौन आता है?", "options": ["ठ","ड","त","च"], "answer": 0, "hint": "ट ठ ड ढ ण", "spoken_q": "Ta ke baad kaun aata hai"}
+          ]
+        }
+      ]
+    },
+    "english": {
+      "name": "English",
+      "icon": "🔤",
+      "color": "#534AB7",
+      "lessons": [
+        {
+          "id": "e1",
+          "title": "Animals & Their Sounds",
+          "level": 1,
+          "content": "Let's learn about animals!\n\n🐄 Cow → Moo\n🐕 Dog → Woof / Bark\n🐱 Cat → Meow\n🦁 Lion → Roar\n🐦 Bird → Tweet / Chirp\n🐸 Frog → Croak\n🐍 Snake → Hiss",
+          "example_visual": "🐄=Moo | 🐕=Woof | 🐱=Meow | 🦁=Roar",
+          "question_pool": [
+            {"q": "What sound does a cow make?", "options": ["Woof","Moo","Meow","Roar"], "answer": 1, "hint": "Think of a village cow...", "spoken_q": "What sound does a cow make"},
+            {"q": "Which animal says 'Roar'?", "options": ["Dog","Cat","Lion","Bird"], "answer": 2, "hint": "King of the jungle!", "spoken_q": "Which animal says Roar"},
+            {"q": "What is the English word for 'बिल्ली'?", "options": ["Dog","Lion","Cat","Cow"], "answer": 2, "hint": "It says Meow", "spoken_q": "What is billee in English"},
+            {"q": "A bird makes which sound?", "options": ["Moo","Bark","Chirp","Roar"], "answer": 2, "hint": "Small birds in trees...", "spoken_q": "What sound does a bird make"},
+            {"q": "How do you say 'कुत्ता' in English?", "options": ["Cat","Cow","Lion","Dog"], "answer": 3, "hint": "Man's best friend", "spoken_q": "What is kutta in English"},
+            {"q": "What does a frog say?", "options": ["Moo","Croak","Hiss","Bark"], "answer": 1, "hint": "In a pond...", "spoken_q": "What does a frog say"},
+            {"q": "A snake makes which sound?", "options": ["Roar","Tweet","Hiss","Moo"], "answer": 2, "hint": "Sssss...", "spoken_q": "What sound does a snake make"},
+            {"q": "'शेर' in English is?", "options": ["Tiger","Elephant","Lion","Bear"], "answer": 2, "hint": "Sher = Jungle ka raja", "spoken_q": "What is sher in English"},
+            {"q": "Which animal barks?", "options": ["Cat","Dog","Cow","Bird"], "answer": 1, "hint": "Your pet at home...", "spoken_q": "Which animal barks"},
+            {"q": "'हाथी' in English is?", "options": ["Horse","Elephant","Donkey","Camel"], "answer": 1, "hint": "Biggest land animal", "spoken_q": "What is haathi in English"}
+          ]
+        },
+        {
+          "id": "e2",
+          "title": "Colours (रंग)",
+          "level": 2,
+          "content": "Let's learn colours in English!\n\n🔴 Red — लाल\n🟠 Orange — नारंगी\n🟡 Yellow — पीला\n🟢 Green — हरा\n🔵 Blue — नीला\n🟣 Purple — बैंगनी\n⚫ Black — काला\n⚪ White — सफ़ेद",
+          "example_visual": "🔴=Red | 🟡=Yellow | 🟢=Green | 🔵=Blue",
+          "question_pool": [
+            {"q": "'लाल' in English is?", "options": ["Blue","Green","Red","Yellow"], "answer": 2, "hint": "Lal tamatar...", "spoken_q": "What is laal in English"},
+            {"q": "Sky is which colour?", "options": ["Red","Green","Blue","Yellow"], "answer": 2, "hint": "Look up!", "spoken_q": "Sky is which colour"},
+            {"q": "'हरा' in English is?", "options": ["Green","Blue","Red","White"], "answer": 0, "hint": "Grass is this colour", "spoken_q": "What is hara in English"},
+            {"q": "Sun is which colour?", "options": ["Blue","Red","Yellow","Green"], "answer": 2, "hint": "Bright and warm...", "spoken_q": "Sun is which colour"},
+            {"q": "'काला' in English is?", "options": ["White","Black","Gray","Blue"], "answer": 1, "hint": "Opposite of white", "spoken_q": "What is kaala in English"},
+            {"q": "'नीला' in English is?", "options": ["Green","Purple","Blue","Red"], "answer": 2, "hint": "Same as sky colour", "spoken_q": "What is neela in English"},
+            {"q": "What colour is milk?", "options": ["Black","Yellow","White","Blue"], "answer": 2, "hint": "Gaay ka doodh...", "spoken_q": "What colour is milk"},
+            {"q": "'पीला' in English is?", "options": ["Yellow","Orange","Green","Pink"], "answer": 0, "hint": "Same as banana colour", "spoken_q": "What is peela in English"}
+          ]
+        }
+      ]
+    }
+  }
+}

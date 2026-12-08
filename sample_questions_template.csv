@@ -1,0 +1,7 @@
+class,subject,chapter,question,option_a,option_b,option_c,option_d,answer,hint,difficulty,spoken_q
+1,maths,Teacher Maths,5 + 4 = ?,8,9,10,7,B,5 उँगलियाँ और 4 उँगलियाँ गिनो,1,paanch aur chaar kitne hote hain
+3,science,हमारा पर्यावरण,पेड़ हमें कौन सी गैस देते हैं?,ऑक्सीजन,कार्बन डाइऑक्साइड,नाइट्रोजन,धुआँ,A,हम साँस में यही लेते हैं,1,
+2,english,My Words,Which word is a fruit?,Chair,Mango,Pen,Bus,Mango,It is yellow and sweet,1,
+4,hindi,मेरे शब्द,'दिन' का विलोम क्या है?,रात,सुबह,शाम,दोपहर,1,अँधेरा,1,
+5,reasoning,Teacher Puzzles,"2, 4, 8, 16, ?",20,24,32,18,C,हर बार दोगुना,2,
+3,activity,⏰ समय गतिविधि,घड़ी की छोटी सुई क्या बताती है?,घंटा,मिनट,सेकंड,दिन,A,छोटी सुई धीरे चलती है,1,
